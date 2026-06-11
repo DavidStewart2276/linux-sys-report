@@ -1,6 +1,7 @@
 #!/bin/bash
 # Script Name: sysreport.sh
 # Purpose: This script gathers  system information such as (OS, hardware, network, and status) into a readable output without requiring the user to remember a bunch of individual Linux commands.
+
 # Get basic info
 host=$(hostname)
 current_user=$USER
